@@ -1,3 +1,9 @@
+Fork of 86Box, to support the IBM 4680/4690 NVRAM card. These improvements were LLM written. This documentation is not.
+
+
+Original 86Box README.md:
+=========================
+
 (We need help in developing this emulator! See https://github.com/86Box/86Box/issues/7386 for details. Any and all help is appreciated.)
 
 86Box
